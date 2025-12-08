@@ -9,7 +9,7 @@ ___
 
 **Who I Am**
 
--Name: Ticha precious Awa
+-  Name: Ticha precious Awa
 
 **Interests:**
 

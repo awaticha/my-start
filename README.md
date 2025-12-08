@@ -76,4 +76,5 @@ I’m excited to connect with like-minded individuals, share ideas, and work on 
 Thank you for stopping by and reading about my journey. I’m dedicated to achieving my goals and making an impact in the IT world. Let’s build the future together!
 
 -  awaticha
+-  IMG_E4686.JPG
 
